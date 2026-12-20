@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:191926,55:2B2B3E,100:A596CD&height=180&section=header&text=Python%20Geek&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=Fundamentals%20of%20Programming%20(Python)%20%7C%20IUST%204051&descSize=16&descAlignY=60&descColor=C6B9E8" width="100%" alt="Python Geek Banner" />
+<img src="https://github.com/user-attachments/assets/ac4e55ea-fdb3-4c6b-998e-864f31065d9d" width="100%" alt="Python Geek — Fundamentals of Programming (Python)" />
 
 [Python](https://www.google.com/search?q=https%3A%2F%2Fwww.python.org%2F) [Jupyter](https://www.google.com/search?q=https%3A%2F%2Fjupyter.org%2F)  
 
